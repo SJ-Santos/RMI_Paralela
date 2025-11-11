@@ -11,7 +11,8 @@ public class Benchmark {
         long seed = 42;
 
         var rand = new java.util.Random(seed);
-        var op = Cliente.conectar();
+        Cliente cliente = new Cliente();           // instância criada
+        var op = cliente.conectar();               // chamada correta
 
         FileWriter fw = new FileWriter("logs/resultado.csv", true);
         fw.write("repeticao,tempo_ms\n");
@@ -32,4 +33,3 @@ public class Benchmark {
         System.out.println("Benchmark finalizado.");
     }
 }
-
