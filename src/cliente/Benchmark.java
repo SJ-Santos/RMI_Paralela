@@ -24,7 +24,7 @@ public class Benchmark {
             long t1 = System.nanoTime();
             op.soma(a, b);
             long t2 = System.nanoTime();
-
+            System.out.println(op.soma(a, b));
             double ms = (t2 - t1) / 1_000_000.0;
             fw.write(i + "," + ms + "\n");
         }
